@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TransitOps — Fleet Operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="login-screen" class="login-screen">
+  <div class="login-card">
+    <div class="login-brand">
+      <div class="brand-mark">TO</div>
+      <div>
+        <div class="brand-name">TransitOps</div>
+        <div class="brand-sub">Smart Transport Operations Platform</div>
+      </div>
+    </div>
+    <form id="login-form">
+      <label>Email
+        <input type="email" id="login-email" required placeholder="fleet@transitops.com" />
+      </label>
+      <label>Password
+        <input type="password" id="login-password" required placeholder="••••••••" />
+      </label>
+      <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+      <div id="login-error" class="form-error"></div>
+    </form>
+    <div class="login-demo">
+      <div class="login-demo-title">Demo accounts <span>(password: password123)</span></div>
+      <button class="demo-chip" data-email="fleet@transitops.com">Fleet Manager</button>
+      <button class="demo-chip" data-email="driver@transitops.com">Driver</button>
+      <button class="demo-chip" data-email="safety@transitops.com">Safety Officer</button>
+      <button class="demo-chip" data-email="finance@transitops.com">Financial Analyst</button>
+    </div>
+  </div>
+</div>
+
+<!-- APP SHELL -->
+<div id="app-shell" class="app-shell hidden">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-mark">TO</div>
+      <div class="brand-name">TransitOps</div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-view="dashboard" data-perm="dashboard:read">
+        <span class="nav-dot"></span>Dashboard</button>
+      <button class="nav-item" data-view="vehicles" data-perm="vehicles:read">
+        <span class="nav-dot"></span>Vehicle Registry</button>
+      <button class="nav-item" data-view="drivers" data-perm="drivers:read">
+        <span class="nav-dot"></span>Drivers</button>
+      <button class="nav-item" data-view="trips" data-perm="trips:read">
+        <span class="nav-dot"></span>Trips</button>
+      <button class="nav-item" data-view="maintenance" data-perm="maintenance:read">
+        <span class="nav-dot"></span>Maintenance</button>
+      <button class="nav-item" data-view="fuel" data-perm="fuel:read">
+        <span class="nav-dot"></span>Fuel &amp; Expenses</button>
+      <button class="nav-item" data-view="reports" data-perm="reports:read">
+        <span class="nav-dot"></span>Reports</button>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-chip">
+        <div class="user-avatar" id="user-avatar">?</div>
+        <div>
+          <div class="user-name" id="user-name">—</div>
+          <div class="user-role" id="user-role">—</div>
+        </div>
+      </div>
+      <button id="logout-btn" class="btn btn-ghost btn-block">Sign out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="topbar-eyebrow" id="view-eyebrow">OPERATIONS</div>
+        <h1 id="view-title">Dashboard</h1>
+      </div>
+      <div class="topbar-actions" id="view-actions"></div>
+    </header>
+    <div class="view-body" id="view-body"><!-- rendered by app.js --></div>
+  </main>
+</div>
+
+<!-- MODAL -->
+<div id="modal-backdrop" class="modal-backdrop hidden">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modal-title">Title</h3>
+      <button id="modal-close" class="icon-btn">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

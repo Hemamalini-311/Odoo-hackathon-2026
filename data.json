@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Priya Fleet",
+      "email": "fleet@transitops.com",
+      "password": "40dd079f4ca6aadb35d23ba19cb0821c:7bc12d8069fe051599c5acc079424ec3e6e14f08de4569a70d3b6325fec501f54a2699a60ca09b0fa2fd72419504aaf4e97c1391399ad29f0d93e828995fe436",
+      "role": "FleetManager"
+    },
+    {
+      "id": 2,
+      "name": "Arjun Driver",
+      "email": "driver@transitops.com",
+      "password": "9c924bc33e7e300aefabd064b0d04289:12380abb2a4b2f15ee632b57afcd2045bd96e60084c0b6ac8fda880a684491885f0b7e8f23fd6f219033291e6c1c6d70796c47469a43ed279977861522c827f0",
+      "role": "Driver"
+    },
+    {
+      "id": 3,
+      "name": "Meera Safety",
+      "email": "safety@transitops.com",
+      "password": "09090e13deafc848cd7727b058fa8304:6f9b07e9fe88d1ad223052d7bd6d9ce342187d52527c462e44444ed678a9395f5fb485c6637a22894f85d4c01fb5421fd0aa0c1b1fcbac0cad24ea73a4c66669",
+      "role": "SafetyOfficer"
+    },
+    {
+      "id": 4,
+      "name": "Kabir Finance",
+      "email": "finance@transitops.com",
+      "password": "e4b6e6a9690552f8040f005a4b9cf1ae:7d3f27a4cd6b15069316fc6ce3a6cd73d872c848700ae160857f08f24f09816d987542718b7f6866aa66edc1fb9e90e9df6b504f0f8615403a0bab18b8da2bb9",
+      "role": "FinancialAnalyst"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "regNumber": "TN-01-AB-1234",
+      "name": "Van-05",
+      "type": "Van",
+      "maxLoad": 500,
+      "odometer": 12500,
+      "acquisitionCost": 850000,
+      "status": "Available",
+      "region": "Chennai"
+    },
+    {
+      "id": 2,
+      "regNumber": "TN-02-CD-5678",
+      "name": "Truck-11",
+      "type": "Truck",
+      "maxLoad": 3000,
+      "odometer": 45210,
+      "acquisitionCost": 2200000,
+      "status": "Available",
+      "region": "Coimbatore"
+    },
+    {
+      "id": 3,
+      "regNumber": "TN-03-EF-9012",
+      "name": "Mini-Truck-02",
+      "type": "Mini-Truck",
+      "maxLoad": 1200,
+      "odometer": 8900,
+      "acquisitionCost": 1100000,
+      "status": "In Shop",
+      "region": "Chennai"
+    },
+    {
+      "id": 4,
+      "regNumber": "TN-04-GH-3456",
+      "name": "Van-09",
+      "type": "Van",
+      "maxLoad": 600,
+      "odometer": 30210,
+      "acquisitionCost": 900000,
+      "status": "Retired",
+      "region": "Madurai"
+    }
+  ],
+  "drivers": [
+    {
+      "id": 1,
+      "name": "Alex Kumar",
+      "licenseNumber": "DL-TN-000123",
+      "licenseCategory": "LMV",
+      "licenseExpiry": "2027-05-01",
+      "contact": "9000000001",
+      "safetyScore": 92,
+      "status": "Available"
+    },
+    {
+      "id": 2,
+      "name": "Ravi Shankar",
+      "licenseNumber": "DL-TN-000456",
+      "licenseCategory": "HMV",
+      "licenseExpiry": "2025-01-01",
+      "contact": "9000000002",
+      "safetyScore": 78,
+      "status": "Available"
+    },
+    {
+      "id": 3,
+      "name": "Suresh Babu",
+      "licenseNumber": "DL-TN-000789",
+      "licenseCategory": "HMV",
+      "licenseExpiry": "2026-11-11",
+      "contact": "9000000003",
+      "safetyScore": 88,
+      "status": "Suspended"
+    }
+  ],
+  "trips": [],
+  "maintenanceLogs": [
+    {
+      "id": 1,
+      "vehicleId": 3,
+      "description": "Brake pad replacement",
+      "cost": 4500,
+      "status": "active",
+      "createdAt": "2026-07-12T04:34:05.223Z",
+      "closedAt": null
+    }
+  ],
+  "fuelLogs": [],
+  "expenses": [],
+  "sessions": {
+    "38129af26066ee48b0bc374edef3f1b4a74610b17080b175": 1
+  },
+  "meta": {
+    "nextTripId": 1
+  }
+}
