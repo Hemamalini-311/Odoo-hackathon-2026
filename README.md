@@ -1,3 +1,4 @@
+HEAD
 # TransitOps — Smart Transport Operations Platform
 
 A working, end-to-end transport operations platform: vehicle registry, driver management,
@@ -84,3 +85,6 @@ transitops/
   REST API + vanilla JS frontend) makes all of these straightforward to bolt on.
 - To move off the JSON file to a real database, only `server.js`'s `loadDB`/`saveDB` and the
   route handlers' array lookups need to change — the API contract can stay identical.
+=======
+# Odoo-hackathon-2026
+444370733b146358e557549f5c8f3ea7da0af333
